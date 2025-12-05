@@ -1,0 +1,108 @@
+# Environment Variables
+.env.local
+.env.test
+.env
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+backend/venv/
+backend/env/
+backend/.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+nutriflow_test_db.*
+
+# Testing
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+debug.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Flutter
+frontend/build/
+frontend/ios/Flutter/Flutter.podspec
+frontend/ios/Flutter/Flutter.framework
+frontend/ios/Flutter/Flutter.xcframework
+frontend/ios/Flutter/Flutter.podspec
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/.pub-cache/
+frontend/.pub/
+frontend/pubspec.lock
+frontend/coverage/
+
+# Secrets
+*.pem
+*.key
+*.p12
+credentials.json
+service-account-key.json
+
+# Local development
+local_settings.py
+dev.db
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+*~
+.#*
